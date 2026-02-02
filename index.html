@@ -13,11 +13,84 @@
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <!-- Header -->
     <header>
       <nav>
         <div class="logo-container">
-          <img src="logo.png" alt="CleanGuard Logo" class="logo" />
+          <svg
+            class="logo"
+            viewBox="0 0 100 100"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <!-- Shield outline -->
+            <path
+              d="M50 10 L20 25 L20 50 Q20 70 50 85 Q80 70 80 50 L80 25 Z"
+              fill="#2563eb"
+              opacity="0.1"
+              stroke="#2563eb"
+              stroke-width="3"
+            />
+
+            <!-- Inner shield -->
+            <path
+              d="M50 20 L30 30 L30 48 Q30 62 50 73 Q70 62 70 48 L70 30 Z"
+              fill="#2563eb"
+            />
+
+            <!-- Bug/pest symbol (crossed out) -->
+            <ellipse
+              cx="50"
+              cy="45"
+              rx="10"
+              ry="14"
+              fill="white"
+              opacity="0.3"
+            />
+            <circle cx="46" cy="42" r="2" fill="white" />
+            <circle cx="54" cy="42" r="2" fill="white" />
+
+            <!-- X mark over bug -->
+            <line
+              x1="40"
+              y1="38"
+              x2="60"
+              y2="52"
+              stroke="#f59e0b"
+              stroke-width="4"
+              stroke-linecap="round"
+            />
+            <line
+              x1="60"
+              y1="38"
+              x2="40"
+              y2="52"
+              stroke="#f59e0b"
+              stroke-width="4"
+              stroke-linecap="round"
+            />
+
+            <!-- Sparkle effect (animated) -->
+            <circle
+              class="sparkle sparkle-1"
+              cx="70"
+              cy="25"
+              r="2"
+              fill="#f59e0b"
+            />
+            <circle
+              class="sparkle sparkle-2"
+              cx="30"
+              cy="30"
+              r="1.5"
+              fill="#2563eb"
+            />
+            <circle
+              class="sparkle sparkle-3"
+              cx="65"
+              cy="55"
+              r="1.5"
+              fill="#f59e0b"
+            />
+          </svg>
           <span class="brand-name">CleanGuard</span>
         </div>
         <ul class="nav-links">
@@ -30,114 +103,99 @@
       </nav>
     </header>
 
-    <!-- Hero Section -->
     <section id="accueil" class="hero">
-      <div class="hero-content">
-        <div class="hero-text">
-          <h1>
-            Protection Totale Contre
-            <span class="highlight">Rats & Insectes</span>
-          </h1>
-          <p>
-            Solutions professionnelles de désinfection et dératisation pour
-            votre tranquillité d'esprit. Intervention rapide 7j/7.
-          </p>
-          <div class="hero-buttons">
-            <a href="#contact" class="btn-primary">Demander un Devis</a>
-            <a href="#services" class="btn-secondary">Nos Services</a>
+      <div class="hero-slider">
+        <!-- Slide 1 -->
+        <div class="slide active">
+          <div class="slide-background">
+            <img
+              src="slider-image-1.jpg"
+              alt="Protection contre rats et insectes"
+              loading="eager"
+            />
+          </div>
+          <div class="slide-overlay"></div>
+          <div class="hero-content">
+            <div class="hero-text">
+              <h1>
+                Protection Totale Contre
+                <span class="highlight">Rats & Insectes</span>
+              </h1>
+              <p>
+                Solutions professionnelles de désinfection et dératisation pour
+                votre tranquillité d'esprit. Intervention rapide 7j/7.
+              </p>
+              <div class="hero-buttons">
+                <a href="#contact" class="btn-primary">Demander un Devis</a>
+                <a href="#services" class="btn-secondary">Nos Services</a>
+              </div>
+            </div>
           </div>
         </div>
-        <div class="hero-image">
-          <svg
-            class="hero-shield"
-            viewBox="0 0 400 450"
-            xmlns="http://www.w3.org/2000/svg"
-          >
-            <!-- Large Shield -->
-            <defs>
-              <linearGradient id="shieldGrad" x1="0%" y1="0%" x2="0%" y2="100%">
-                <stop
-                  offset="0%"
-                  style="stop-color: #00a86b; stop-opacity: 1"
-                />
-                <stop
-                  offset="100%"
-                  style="stop-color: #008555; stop-opacity: 1"
-                />
-              </linearGradient>
-            </defs>
-            <path
-              d="M200 20 L360 70 L360 200 Q360 320 200 420 Q40 320 40 200 L40 70 Z"
-              fill="url(#shieldGrad)"
-              stroke="#FFB800"
-              stroke-width="4"
-            />
-            <path
-              d="M200 40 L340 85 L340 200 Q340 310 200 400 Q60 310 60 200 L60 85 Z"
-              fill="none"
-              stroke="rgba(255,255,255,0.2)"
-              stroke-width="2"
-            />
 
-            <!-- Large X over pests -->
-            <line
-              x1="120"
-              y1="140"
-              x2="280"
-              y2="280"
-              stroke="#FF3333"
-              stroke-width="16"
-              stroke-linecap="round"
-              opacity="0.9"
+        <!-- Slide 2 -->
+        <div class="slide">
+          <div class="slide-background">
+            <img
+              src="slider-image-2.jpg"
+              alt="Intervention rapide 24/7"
+              loading="eager"
             />
-            <line
-              x1="280"
-              y1="140"
-              x2="120"
-              y2="280"
-              stroke="#FF3333"
-              stroke-width="16"
-              stroke-linecap="round"
-              opacity="0.9"
-            />
-
-            <!-- Checkmark -->
-            <path
-              d="M150 340 L180 370 L250 290"
-              stroke="#FFB800"
-              stroke-width="14"
-              fill="none"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-            />
-
-            <!-- Text -->
-            <text
-              x="200"
-              y="180"
-              font-family="Bebas Neue, sans-serif"
-              font-size="40"
-              fill="white"
-              text-anchor="middle"
-            >
-              100%
-            </text>
-            <text
-              x="200"
-              y="220"
-              font-family="Bebas Neue, sans-serif"
-              font-size="32"
-              fill="white"
-              text-anchor="middle"
-            >
-              PROTÉGÉ
-            </text>
-          </svg>
+          </div>
+          <div class="slide-overlay"></div>
+          <div class="hero-content">
+            <div class="hero-text">
+              <h1>Intervention <span class="highlight">Rapide</span> 24/7</h1>
+              <p>
+                Service d'urgence disponible jour et nuit. Nos équipes
+                interviennent rapidement pour protéger votre espace.
+              </p>
+              <div class="hero-buttons">
+                <a href="#contact" class="btn-primary">Appeler Maintenant</a>
+                <a href="#pourquoi" class="btn-secondary">Pourquoi Nous</a>
+              </div>
+            </div>
+          </div>
         </div>
+
+        <!-- Slide 3 -->
+        <div class="slide">
+          <div class="slide-background">
+            <img
+              src="slider-image-3.jpg"
+              alt="Hygiène et sécurité sanitaire"
+              loading="eager"
+            />
+          </div>
+          <div class="slide-overlay"></div>
+          <div class="hero-content">
+            <div class="hero-text">
+              <h1>
+                Hygiène et <span class="highlight">Sécurité</span> Sanitaire
+              </h1>
+              <p>
+                Nous utilisons les dernières technologies pour garantir un
+                environnement sain à Casablanca.
+              </p>
+              <div class="hero-buttons">
+                <a href="#contact" class="btn-primary">Nous Contacter</a>
+                <a href="#services" class="btn-secondary">Services</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="slider-dots">
+          <span class="dot active" data-slide="0"></span>
+          <span class="dot" data-slide="1"></span>
+          <span class="dot" data-slide="2"></span>
+        </div>
+
+        <button class="slider-arrow prev" aria-label="Previous slide">‹</button>
+        <button class="slider-arrow next" aria-label="Next slide">›</button>
       </div>
     </section>
 
-    <!-- Services Section -->
     <section id="services" class="services">
       <div class="section-title">
         <h2>Nos Services Professionnels</h2>
@@ -145,7 +203,33 @@
       </div>
       <div class="services-grid">
         <div class="service-card">
-          <div class="service-icon">🐀</div>
+          <div class="service-icon">
+            <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="32" cy="32" r="30" fill="#2563eb" opacity="0.1" />
+              <path
+                d="M32 16 L24 20 L24 32 Q24 40 32 46 Q40 40 40 32 L40 20 Z"
+                fill="#2563eb"
+              />
+              <line
+                x1="28"
+                y1="28"
+                x2="36"
+                y2="36"
+                stroke="white"
+                stroke-width="2"
+                stroke-linecap="round"
+              />
+              <line
+                x1="36"
+                y1="28"
+                x2="28"
+                y2="36"
+                stroke="white"
+                stroke-width="2"
+                stroke-linecap="round"
+              />
+            </svg>
+          </div>
           <h3>Dératisation</h3>
           <p>
             Élimination complète et durable des rats, souris et rongeurs de tous
@@ -160,7 +244,30 @@
         </div>
 
         <div class="service-card">
-          <div class="service-icon">🦟</div>
+          <div class="service-icon">
+            <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="32" cy="32" r="30" fill="#0ea5e9" opacity="0.1" />
+              <ellipse cx="32" cy="32" rx="12" ry="16" fill="#0ea5e9" />
+              <circle cx="28" cy="28" r="2" fill="white" />
+              <circle cx="36" cy="28" r="2" fill="white" />
+              <line
+                x1="20"
+                y1="32"
+                x2="12"
+                y2="28"
+                stroke="#0ea5e9"
+                stroke-width="2"
+              />
+              <line
+                x1="44"
+                y1="32"
+                x2="52"
+                y2="28"
+                stroke="#0ea5e9"
+                stroke-width="2"
+              />
+            </svg>
+          </div>
           <h3>Désinsectisation</h3>
           <p>
             Traitement professionnel contre tous types d'insectes : cafards,
@@ -175,7 +282,60 @@
         </div>
 
         <div class="service-card">
-          <div class="service-icon">✨</div>
+          <div class="service-icon">
+            <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="32" cy="32" r="30" fill="#14b8a6" opacity="0.1" />
+              <circle
+                cx="32"
+                cy="32"
+                r="18"
+                fill="none"
+                stroke="#14b8a6"
+                stroke-width="3"
+              />
+              <circle
+                cx="32"
+                cy="32"
+                r="12"
+                fill="none"
+                stroke="#14b8a6"
+                stroke-width="2"
+              />
+              <circle cx="32" cy="32" r="3" fill="#14b8a6" />
+              <line
+                x1="32"
+                y1="14"
+                x2="32"
+                y2="20"
+                stroke="#14b8a6"
+                stroke-width="2"
+              />
+              <line
+                x1="32"
+                y1="44"
+                x2="32"
+                y2="50"
+                stroke="#14b8a6"
+                stroke-width="2"
+              />
+              <line
+                x1="14"
+                y1="32"
+                x2="20"
+                y2="32"
+                stroke="#14b8a6"
+                stroke-width="2"
+              />
+              <line
+                x1="44"
+                y1="32"
+                x2="50"
+                y2="32"
+                stroke="#14b8a6"
+                stroke-width="2"
+              />
+            </svg>
+          </div>
           <h3>Désinfection</h3>
           <p>
             Assainissement et désinfection complète de vos espaces
@@ -190,7 +350,63 @@
         </div>
 
         <div class="service-card">
-          <div class="service-icon">🏢</div>
+          <div class="service-icon">
+            <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="32" cy="32" r="30" fill="#8b5cf6" opacity="0.1" />
+              <rect
+                x="16"
+                y="20"
+                width="32"
+                height="28"
+                rx="2"
+                fill="none"
+                stroke="#8b5cf6"
+                stroke-width="3"
+              />
+              <line
+                x1="24"
+                y1="12"
+                x2="24"
+                y2="20"
+                stroke="#8b5cf6"
+                stroke-width="3"
+                stroke-linecap="round"
+              />
+              <line
+                x1="40"
+                y1="12"
+                x2="40"
+                y2="20"
+                stroke="#8b5cf6"
+                stroke-width="3"
+                stroke-linecap="round"
+              />
+              <line
+                x1="22"
+                y1="30"
+                x2="42"
+                y2="30"
+                stroke="#8b5cf6"
+                stroke-width="2"
+              />
+              <line
+                x1="22"
+                y1="36"
+                x2="36"
+                y2="36"
+                stroke="#8b5cf6"
+                stroke-width="2"
+              />
+              <line
+                x1="22"
+                y1="42"
+                x2="38"
+                y2="42"
+                stroke="#8b5cf6"
+                stroke-width="2"
+              />
+            </svg>
+          </div>
           <h3>Contrats Professionnels</h3>
           <p>
             Plans de maintenance préventive pour entreprises, restaurants,
@@ -206,7 +422,6 @@
       </div>
     </section>
 
-    <!-- Why Choose Us Section -->
     <section id="pourquoi" class="why-us">
       <div class="section-title">
         <h2>Pourquoi Choisir CleanGuard ?</h2>
@@ -214,7 +429,36 @@
       </div>
       <div class="why-us-content">
         <div class="feature-box">
-          <div class="feature-icon">⚡</div>
+          <div class="feature-icon">
+            <svg
+              viewBox="0 0 64 64"
+              xmlns="http://www.w3.org/2000/svg"
+              fill="white"
+            >
+              <path
+                d="M32 8 L38 24 L54 24 L42 34 L46 50 L32 40 L18 50 L22 34 L10 24 L26 24 Z"
+              />
+              <circle cx="32" cy="32" r="2" fill="white" />
+              <line
+                x1="32"
+                y1="32"
+                x2="32"
+                y2="16"
+                stroke="white"
+                stroke-width="2"
+                stroke-linecap="round"
+              />
+              <line
+                x1="32"
+                y1="32"
+                x2="46"
+                y2="24"
+                stroke="white"
+                stroke-width="2"
+                stroke-linecap="round"
+              />
+            </svg>
+          </div>
           <h3>Intervention Rapide</h3>
           <p>
             Disponibles 7j/7 avec intervention sous 2 heures en cas d'urgence.
@@ -223,7 +467,26 @@
         </div>
 
         <div class="feature-box">
-          <div class="feature-icon">🎓</div>
+          <div class="feature-icon">
+            <svg
+              viewBox="0 0 64 64"
+              xmlns="http://www.w3.org/2000/svg"
+              fill="white"
+            >
+              <circle cx="32" cy="20" r="8" />
+              <path
+                d="M32 30 Q20 32 20 44 L20 52 L44 52 L44 44 Q44 32 32 30 Z"
+              />
+              <path
+                d="M28 16 L28 8 L36 8 L36 16"
+                stroke="white"
+                stroke-width="2"
+                fill="none"
+              />
+              <circle cx="24" cy="10" r="2" />
+              <circle cx="40" cy="10" r="2" />
+            </svg>
+          </div>
           <h3>Experts Certifiés</h3>
           <p>
             Techniciens formés et certifiés avec plus de 15 ans d'expérience
@@ -232,7 +495,31 @@
         </div>
 
         <div class="feature-box">
-          <div class="feature-icon">🌱</div>
+          <div class="feature-icon">
+            <svg
+              viewBox="0 0 64 64"
+              xmlns="http://www.w3.org/2000/svg"
+              fill="white"
+            >
+              <path
+                d="M32 12 Q24 18 24 28 L24 44 Q24 50 32 54 Q40 50 40 44 L40 28 Q40 18 32 12 Z"
+              />
+              <ellipse cx="28" cy="26" rx="2" ry="4" />
+              <ellipse cx="36" cy="26" rx="2" ry="4" />
+              <path
+                d="M26 34 Q28 36 30 34"
+                stroke="white"
+                stroke-width="1.5"
+                fill="none"
+              />
+              <path
+                d="M34 34 Q36 36 38 34"
+                stroke="white"
+                stroke-width="1.5"
+                fill="none"
+              />
+            </svg>
+          </div>
           <h3>Produits Écologiques</h3>
           <p>
             Utilisation de produits certifiés, respectueux de l'environnement et
@@ -241,7 +528,30 @@
         </div>
 
         <div class="feature-box">
-          <div class="feature-icon">✅</div>
+          <div class="feature-icon">
+            <svg
+              viewBox="0 0 64 64"
+              xmlns="http://www.w3.org/2000/svg"
+              fill="white"
+            >
+              <circle
+                cx="32"
+                cy="32"
+                r="24"
+                fill="none"
+                stroke="white"
+                stroke-width="4"
+              />
+              <path
+                d="M20 32 L28 42 L46 22"
+                stroke="white"
+                stroke-width="4"
+                fill="none"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </div>
           <h3>Garantie Résultats</h3>
           <p>
             Nous garantissons l'efficacité de nos traitements avec un suivi
@@ -251,7 +561,6 @@
       </div>
     </section>
 
-    <!-- Process Section -->
     <section class="process">
       <div class="process-content">
         <div class="section-title">
@@ -275,7 +584,7 @@
             <h3>Plan d'Action</h3>
             <p>
               Élaboration d'un plan de traitement personnalisé avec devis
-              détaillé et transparent.
+              detailed et transparent.
             </p>
           </div>
 
@@ -300,7 +609,6 @@
       </div>
     </section>
 
-    <!-- Contact Section -->
     <section id="contact" class="contact">
       <div class="section-title">
         <h2>Contactez-Nous</h2>
@@ -316,7 +624,17 @@
 
           <div class="contact-details">
             <div class="contact-item">
-              <div class="contact-item-icon">📞</div>
+              <div class="contact-item-icon">
+                <svg
+                  viewBox="0 0 24 24"
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="white"
+                >
+                  <path
+                    d="M20 15.5c-1.25 0-2.45-.2-3.57-.57a1.02 1.02 0 0 0-1.02.24l-2.2 2.2a15.045 15.045 0 0 1-6.59-6.59l2.2-2.21a.96.96 0 0 0 .25-1A11.36 11.36 0 0 1 8.5 4c0-.55-.45-1-1-1H4c-.55 0-1 .45-1 1 0 9.39 7.61 17 17 17 .55 0 1-.45 1-1v-3.5c0-.55-.45-1-1-1z"
+                  />
+                </svg>
+              </div>
               <div class="contact-item-text">
                 <h4>Téléphone</h4>
                 <p>+212 5XX-XXXXXX<br />Urgences 24/7</p>
@@ -324,7 +642,17 @@
             </div>
 
             <div class="contact-item">
-              <div class="contact-item-icon">✉️</div>
+              <div class="contact-item-icon">
+                <svg
+                  viewBox="0 0 24 24"
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="white"
+                >
+                  <path
+                    d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"
+                  />
+                </svg>
+              </div>
               <div class="contact-item-text">
                 <h4>Email</h4>
                 <p>contact@cleanguard.ma<br />info@cleanguard.ma</p>
@@ -332,22 +660,21 @@
             </div>
 
             <div class="contact-item">
-              <div class="contact-item-icon">📍</div>
+              <div class="contact-item-icon">
+                <svg
+                  viewBox="0 0 24 24"
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="white"
+                >
+                  <path
+                    d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 0 1 0-5 2.5 2.5 0 0 1 0 5z"
+                  />
+                </svg>
+              </div>
               <div class="contact-item-text">
                 <h4>Adresse</h4>
                 <p>
                   Casablanca, Maroc<br />Service disponible dans toute la région
-                </p>
-              </div>
-            </div>
-
-            <div class="contact-item">
-              <div class="contact-item-icon">⏰</div>
-              <div class="contact-item-text">
-                <h4>Horaires</h4>
-                <p>
-                  Lun - Sam: 8h - 20h<br />Dimanche: 9h - 18h<br />Urgences:
-                  24/7
                 </p>
               </div>
             </div>
@@ -399,7 +726,6 @@
       </div>
     </section>
 
-    <!-- Footer -->
     <footer>
       <div class="footer-content">
         <div class="footer-section">
@@ -433,18 +759,11 @@
           <h3>Informations</h3>
           <p>Certifiée ISO 9001</p>
           <p>Agréée par le Ministère de la Santé</p>
-          <p>Assurance responsabilité civile</p>
-          <p>Techniciens certifiés</p>
+          <p>15+ ans d'expérience</p>
         </div>
-      </div>
-      <div class="footer-bottom">
-        <p>
-          CleanGuard - Solutions Professionnelles de Désinfection | Casablanca,
-          Maroc
-        </p>
       </div>
     </footer>
 
-    <script src="script.js"></script>
+    <script src="index.js"></script>
   </body>
 </html>
